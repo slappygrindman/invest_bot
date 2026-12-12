@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
 
   # Déclenchement automatique (actuellement : tous les mercredis à 9h00 UTC)
-  schedule:
-    - cron: '0 9 * * 1-5'
-
+  # schedule:
+  #  - cron: '0 9 * * 1-5'
+   
 jobs:
   run-python-script:
     runs-on: ubuntu-latest
